@@ -37,3 +37,7 @@ L'host può saltare un turno bloccato.
 ## Modifiche
 
 Le carte sono in `cards.js`, una per riga. Test: `npm test`.
+
+## Pubblicare la versione con server
+
+`render.yaml` è pronto per Render: https://render.com/deploy?repo=https://github.com/franccol56-creator/figuraccia

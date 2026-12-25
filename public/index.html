@@ -153,6 +153,8 @@ function connect() {
   };
 }
 document.addEventListener('visibilitychange', () => { if (!document.hidden && me) connect(); });
+// Gli hosting gratuiti si spengono senza richieste: finché si gioca, ne arriva una ogni 4 minuti.
+setInterval(() => { if (me) fetch(`/api/check?code=${me.code}&token=${me.token}`).catch(() => {}); }, 240000);
 /* </rete> */
 function home(msg) {
   stop(); me = v = null; store.set('figuraccia', null);
