@@ -1,0 +1,9 @@
+{
+  "name": "figuraccia",
+  "version": "1.0.0",
+  "description": "Party game multiplayer da telefono: completa la frase, fai una figuraccia.",
+  "main": "server.js",
+  "scripts": { "start": "node server.js", "test": "node --test" },
+  "engines": { "node": ">=18" },
+  "private": true
+}
