@@ -50,6 +50,32 @@ Pensavo fosse amore, invece era ___. Pazienza, ho ancora ___.
 Il corso prematrimoniale prevede due moduli: ___ e ___.
 La ricetta di famiglia: si prende ___, si aggiunge ___ e si nega tutto.
 Prima ___. Poi ___. E così ho perso la patente.
+Porca puttana, chi ha lasciato ___ nel lavandino?
+Scopare è bello, ma hai mai provato ___?
+Mi sono cagato addosso per ___.
+Il cazzo non mi tira più, a meno che non ci sia ___.
+Il nuovo gusto di gelato che nessuno voleva: ___.
+Ho leccato ___ e adesso vedo i suoni.
+Il mercoledì gli gnomi adorano ___.
+Il giudice mi ha dato sei anni per ___. Ne valeva la pena.
+L'arma del delitto? ___.
+Non sono un assassino, ma ___ mi ha provocato.
+Il killer lasciava sempre la stessa firma: ___.
+Alla veglia funebre ho esordito con ___.
+Il discorso del testimone è degenerato con ___.
+Lo zio razzista ha rovinato il cenone con ___.
+«Io non sono razzista, ma ___», disse il più razzista della tavolata.
+Il convegno sulle donne, con soli relatori maschi, si è aperto con ___.
+Il vero maschio alfa non piange mai, tranne per ___.
+Il manuale del perfetto maschilista, capitolo uno: ___.
+Cosa terrorizza davvero un razzista? ___.
+Il bambino ha chiesto come nascono i bambini. Gli ho mostrato ___.
+L'ostetrica ha guardato tra le gambe e ha urlato: «È ___!»
+Dio creò il mondo in sei giorni. Il settimo creò ___ e si vergognò.
+Metti ___ nel culo e ___ in testa: ecco la moda di quest'anno.
+Ho ucciso per ___. Ho pianto per ___.
+Il porno che manca al mondo: ___ incontra ___.
+Il virologo avverte: ___ si trasmette con ___.
 `);
 
 exports.answers = lines(`
@@ -223,4 +249,102 @@ una serenata sotto la finestra sbagliata
 un pranzo di lavoro senza pantaloni
 la vendetta del bidello
 un pugno di Viagra nel risotto
+una scoreggia con il ripieno
+un cazzo disegnato sul gesso della nonna
+due coglioni e un solo neurone
+una sega fatta con il guanto da forno
+una merda a forma di Sardegna
+il buco del culo di un astronauta
+una scopata interrotta dal corriere
+un pompino con l'apparecchio ai denti
+le tette disegnate sul verbale di condominio
+una figa di legno, montata male
+un dito nel culo e uno nella presa
+la diarrea dello sposo
+una sborrata sul divano della suocera
+il cesso dell'autogrill dopo la gita dei pensionati
+un clitoride introvabile, anche con la mappa
+una vescica piena e nessuna speranza
+le emorroidi in alta definizione
+un cazzo moscio in un momento solenne
+una minchiata detta con sicurezza
+il culo sudato sulla sedia di plastica
+un cavallo laureato in odontoiatria
+sette litri di brodo in una borsetta
+un piccione vestito da notaio
+il martedì, ma più umido
+una lasagna che chiede asilo politico
+un cugino fatto interamente di ricotta
+la luna, però in affitto
+un'anguilla con la partita IVA
+il concetto di gomito
+quaranta tartarughe in una Panda
+un termosifone innamorato
+il fantasma di uno yogurt
+una scala che scende soltanto
+un polpo che suona il citofono
+la nebbia, tagliata a cubetti
+un nano da giardino incinto
+mezzo vescovo
+una rotonda senza uscite, dal 1994
+una barzelletta sporca raccontata al battesimo
+un'erezione durante l'elogio funebre
+un trenino al reparto di terapia intensiva
+la salma truccata da festa
+le condoglianze con l'emoji sbagliata
+un brindisi al coma del nonno
+uno spogliarello alla recita dell'asilo
+un rutto durante il minuto di silenzio
+un «quando nasce?» detto a chi non è incinta
+il flirt con la vedova, a bara ancora aperta
+un karaoke in sala parto
+l'ex moglie invitata al secondo viaggio di nozze
+un test di paternità come regalo di Natale
+una barella usata come carrello dei dolci
+un'ascia comprata a rate
+una testata data con affetto
+una motosega e un pomeriggio libero
+il dito mozzato nella macedonia
+un pestaggio tra nonne per l'ultima teglia
+una decapitazione accidentale con l'aquilone
+un cadavere arrotolato nel tappeto buono
+una ginocchiata nei coglioni a scopo terapeutico
+un duello mortale a colpi di stoccafisso
+il commercialista murato in cantina
+una strage di tacchini senza movente
+una pistola nel cestino del picnic
+un sicario pagato in buoni pasto
+una castrazione fatta con le forbici con la punta tonda
+un occhio nel martini
+un'esecuzione sommaria, ma con il buffet
+il tritacarne della felicità
+un omicidio per una pentola lasciata sporca
+un uomo che spiega il ciclo a una ginecologa
+un maschio alfa che non sa accendere la lavatrice
+il patriarcato, abbattuto con una ciabatta
+un femminista a parole con la mamma che gli stira le mutande
+l'orgasmo femminile, questo sconosciuto dal 1978
+un convegno di soli maschi sulla menopausa
+la virilità ferita da una borsa rosa
+un marito che «aiuta in casa» e vuole l'applauso
+un misogino mollato dalla bambola gonfiabile
+un cazzo minuscolo in un SUV enorme
+il parto spiegato da uno che sviene per un prelievo
+un machista chiuso fuori casa in perizoma
+un pene mandato in foto e valutato quattro meno
+un corso di seduzione tenuto da un vergine di 46 anni
+un razzista che scopre il suo test del DNA
+un suprematista con l'eritema solare
+«ho anche un amico straniero», detto da chi non ha amici
+un fascista che si commuove con la kebabberia chiusa
+il busto del Duce usato come fermaporta del cesso
+la razza pura, cioè tre cugini che si sono sposati
+un razzista operato d'urgenza da un chirurgo senegalese
+uno xenofobo in vacanza che si lamenta degli stranieri
+un cappuccio bianco lavato con i calzini rossi
+un nazista allergico al proprio cane pastore
+un patriota che sbaglia l'inno e pure i congiuntivi
+un leghista innamorato perso a Napoli
+il commento sgrammaticato in difesa della lingua italiana
+una ronda di quartiere messa in fuga da un riccio
 `);
