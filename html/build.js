@@ -15,4 +15,4 @@ return { rooms, newRoom, addPlayer, findRoom, auth, actions, broadcast, tick };
 ${rd('rete.js')}`;
 const lib = `<script>/* PeerJS 1.5.4, licenza MIT, https://peerjs.com */\n${rd('peerjs.min.js').replace(/\/\/# sourceMappingURL.*/, '')}</script>\n`;
 const [h, t] = [a.slice(0, a.lastIndexOf('<script>')), a.slice(a.lastIndexOf('<script>'))];
-fs.writeFileSync(path.join(__dirname, '../docs/index.html'), h + lib + t + code + b);
+fs.writeFileSync(path.join(__dirname, '../index.html'), h + lib + t + code + b);

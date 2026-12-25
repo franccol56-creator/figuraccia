@@ -5,7 +5,7 @@ Nome, grafica e carte sono originali.
 
 ## Versione HTML, senza server
 
-`docs/index.html` è il gioco intero in un file. Va messo online su un hosting statico in https
+`index.html` è il gioco intero in un file. Va messo online su un hosting statico in https
 (per esempio Netlify Drop o GitHub Pages) e aperto da tutti allo stesso indirizzo.
 La partita vive nel telefono di chi crea la stanza, che deve tenere la pagina aperta; se la ricarica, la partita riprende.
 I telefoni si trovano tramite il servizio pubblico PeerJS (`0.peerjs.com`) e poi si parlano direttamente via WebRTC:
