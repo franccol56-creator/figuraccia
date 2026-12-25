@@ -104,7 +104,8 @@ label{display:grid;gap:4px;font-weight:700}
 
   <section id="lobby" class="stack" hidden>
     <div><p style="text-align:center;font-weight:700">Codice stanza</p><div class="room" id="room"></div></div>
-    <div class="row"><button id="copy">Copia link</button><button id="wa">Invia su WhatsApp</button></div>
+    <div class="row"><button id="copy">Copia link</button><button id="wa">Invita amici</button></div>
+    <p id="tip" style="font-weight:700" hidden></p>
     <div class="panel"><h2 id="count"></h2><ul class="names" id="names"></ul></div>
     <div class="panel stack" id="rules"></div>
     <div class="panel">
@@ -139,7 +140,7 @@ async function post(path, body) {
   return j;
 }
 function stop() { es?.close(); es = null; clearTimeout(retryT); }
-const leaveSure = () => 'Esci davvero?';
+const leaveSure = () => 'Esci davvero?', hostTip = () => '';
 function connect() {
   clearTimeout(retryT);
   es?.close();
@@ -179,7 +180,12 @@ $('copy').onclick = async () => {
   catch { const t = document.createElement('textarea'); t.value = link(); document.body.append(t); t.select(); const ok = document.execCommand('copy'); t.remove(); if (!ok) return toast(link()); }
   toast('Copiato.');
 };
-$('wa').onclick = () => { location.href = 'https://wa.me/?text=' + encodeURIComponent(`Vieni a fare una figuraccia: ${link()}`); };
+$('wa').onclick = async () => {
+  // Mai cambiare pagina qui: chi ospita deve restare nella stanza.
+  const text = `Vieni a fare una figuraccia: ${link()}`;
+  if (navigator.share) { try { return await navigator.share({ text }); } catch (e) { if (e.name === 'AbortError') return; } }
+  if (!window.open('https://wa.me/?text=' + encodeURIComponent(text), '_blank')) $('copy').click();
+};
 $('fcard').onsubmit = async e => { e.preventDefault(); const text = $('own').value.trim(); if (text && await act('addCard', { text })) { $('own').value = ''; $('own').focus(); } };
 $('start').onclick = () => act('start');
 
@@ -187,6 +193,7 @@ function lobby() {
   const host = v.host === v.me, on = v.players.filter(p => p.on).length;
   $('room').textContent = v.code;
   $('lobby').querySelector('[data-act=leave]').dataset.sure = leaveSure();
+  $('tip').textContent = hostTip(); $('tip').hidden = !hostTip();
   $('count').textContent = v.players.length === 1 ? '1 giocatore' : `${v.players.length} giocatori`;
   $('names').innerHTML = v.players.map(p => `<li class="${p.on ? '' : 'off'}">${esc(p.name)}${p.id === v.host ? ' (host)' : ''}${host && p.id !== v.me ? `<button data-kick="${p.id}" aria-label="Rimuovi ${esc(p.name)}">×</button>` : ''}</li>`).join('');
   const seg = (title, key, opts) => `<div><b>${title}</b><div class="seg">${opts.map(([n, l]) => `<button data-set="${key}" data-n="${n}" aria-pressed="${v[key] === n}" ${host ? '' : 'disabled'}>${l}</button>`).join('')}</div></div>`;
@@ -287,7 +294,12 @@ document.addEventListener('click', async e => {
 /* avvio */
 $('name').value = store.get('figuraccia-nome') || '';
 const hash = /^#([a-z]{4})$/i.exec(location.hash)?.[1]?.toUpperCase();
-if (hash) $('code').value = hash;
+if (hash) {
+  // Arrivo da un invito: l'azione principale è entrare, non creare un'altra stanza.
+  $('code').value = hash; $('codeRow').firstElementChild.hidden = true;
+  $('join').className = 'go'; $('join').textContent = `Entra nella stanza ${hash}`;
+  $('create').className = 'text'; $('create').textContent = 'Crea invece una stanza nuova';
+}
 let saved = null; try { saved = JSON.parse(store.get('figuraccia')); } catch {}
 if (saved?.token && (!hash || hash === saved.code)) { me = saved; connect(); }
 }

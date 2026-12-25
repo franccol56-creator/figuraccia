@@ -1,4 +1,4 @@
-// Unisce motore (server.js), carte, interfaccia e rete P2P in un solo file: node html/build.js
+// Unisce motore (server.js), carte, interfaccia e rete in un solo file: node html/build.js
 const fs = require('fs'), path = require('path');
 const rd = f => fs.readFileSync(path.join(__dirname, f), 'utf8');
 const cut = (s, a, b) => { const i = s.indexOf(a), j = s.indexOf(b); if (i < 0 || j < i) throw new Error('Segnaposto mancante: ' + a); return [s.slice(0, i), s.slice(i, j), s.slice(j)]; };
